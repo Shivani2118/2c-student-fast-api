@@ -1,0 +1,108 @@
+{
+  "info": {
+    "name": "Student API - Postgres Build",
+    "_postman_id": "abcd-5678",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Add Student",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"first_name\":\"Alice\",\"last_name\":\"Kaur\",\"department\":\"CSE\"}"
+        },
+        "url": {
+          "raw": "http://localhost:8000/students/",
+          "host": [
+            "http://localhost:8000"
+          ],
+          "path": [
+            "students",
+            ""
+          ]
+        }
+      }
+    },
+    {
+      "name": "List Students",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:8000/students/",
+          "host": [
+            "http://localhost:8000"
+          ],
+          "path": [
+            "students",
+            ""
+          ]
+        }
+      }
+    },
+    {
+      "name": "Add Score",
+      "request": {
+        "method": "POST",
+        "url": {
+          "raw": "http://localhost:8000/students/1/scores/",
+          "host": [
+            "http://localhost:8000"
+          ],
+          "path": [
+            "students",
+            "1",
+            "scores",
+            ""
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\"subject\":\"Math\",\"score\":95}"
+        }
+      }
+    },
+    {
+      "name": "Top Scorer",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:8000/students/top-scorer/Math",
+          "host": [
+            "http://localhost:8000"
+          ],
+          "path": [
+            "students",
+            "top-scorer",
+            "Math"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Department Average",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:8000/departments/CSE/average-score/",
+          "host": [
+            "http://localhost:8000"
+          ],
+          "path": [
+            "departments",
+            "CSE",
+            "average-score",
+            ""
+          ]
+        }
+      }
+    }
+  ]
+}
